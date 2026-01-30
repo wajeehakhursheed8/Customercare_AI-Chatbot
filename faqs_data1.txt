@@ -1,0 +1,92 @@
+Q: How do I place an order?
+A: You can place an order by adding items to your cart and checking out.
+Q: How can I buy something?
+A: You can place an order by adding items to your cart and checking out.
+Q: What is the process to place an order?
+A: You can place an order by adding items to your cart and checking out.
+Q: How do I make a purchase?
+A: You can place an order by adding items to your cart and checking out.
+
+Q: How can I track my order?
+A: Track your order through the 'My Orders' section in your account.
+Q: Where can I see my order status?
+A: Track your order through the 'My Orders' section in your account.
+Q: How do I know where my order is?
+A: Track your order through the 'My Orders' section in your account.
+Q: Track my package — how?
+A: Track your order through the 'My Orders' section in your account.
+
+Q: What payment methods do you accept?
+A: We accept credit/debit cards, PayPal, and cash on delivery.
+Q: Which payment options are available?
+A: We accept credit/debit cards, PayPal, and cash on delivery.
+Q: How can I pay for my order?
+A: We accept credit/debit cards, PayPal, and cash on delivery.
+Q: Do you accept PayPal or cards?
+A: We accept credit/debit cards, PayPal, and cash on delivery.
+
+Q: How do I cancel my order?
+A: Go to 'My Orders', select the order, and click 'Cancel'.
+Q: Can I cancel my order after placing it?
+A: Go to 'My Orders', select the order, and click 'Cancel'.
+Q: What's the process to cancel an order?
+A: Go to 'My Orders', select the order, and click 'Cancel'.
+Q: I want to cancel — how do I do that?
+A: Go to 'My Orders', select the order, and click 'Cancel'.
+Q: How can I cancel an order?
+A: Go to 'My Orders', select the order, and click 'Cancel'.
+
+
+Q: Do you offer international shipping?
+A: Yes, we ship to over 50 countries worldwide.
+Q: Can you ship products overseas?
+A: Yes, we ship to over 50 countries worldwide.
+Q: Do you deliver to other countries?
+A: Yes, we ship to over 50 countries worldwide.
+Q: Is international delivery available?
+A: Yes, we ship to over 50 countries worldwide.
+
+Q: How long does delivery take?
+A: Delivery takes 3-5 business days within the country.
+Q: What is your delivery time?
+A: Delivery takes 3-5 business days within the country.
+Q: How many days does shipping take?
+A: Delivery takes 3-5 business days within the country.
+Q: When will I get my order?
+A: Delivery takes 3-5 business days within the country.
+
+Q: Can I return a product?
+A: Yes, you can return products within 7 days of delivery.
+Q: How can I return something?
+A: Yes, you can return products within 7 days of delivery.
+Q: Is product return possible?
+A: Yes, you can return products within 7 days of delivery.
+Q: What's your return policy?
+A: Yes, you can return products within 7 days of delivery.
+
+Q: How do I reset my password?
+A: Click on 'Forgot Password' on the login page to reset it.
+Q: I forgot my password — what now?
+A: Click on 'Forgot Password' on the login page to reset it.
+Q: Help me reset my login password.
+A: Click on 'Forgot Password' on the login page to reset it.
+Q: How can I change my password?
+A: Click on 'Forgot Password' on the login page to reset it.
+
+Q: Is there any shipping charge?
+A: Shipping is free for orders above $50.
+Q: Do I have to pay for shipping?
+A: Shipping is free for orders above $50.
+Q: Is delivery free?
+A: Shipping is free for orders above $50.
+Q: What's the shipping fee?
+A: Shipping is free for orders above $50.
+
+Q: How can I contact customer support?
+A: Contact us via email or live chat 24/7.
+Q: How do I reach your support team?
+A: Contact us via email or live chat 24/7.
+Q: I need help — who do I contact?
+A: Contact us via email or live chat 24/7.
+Q: How to talk to customer service?
+A: Contact us via email or live chat 24/7.
